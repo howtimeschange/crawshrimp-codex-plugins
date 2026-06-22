@@ -1,0 +1,20 @@
+{
+  "name": "crawshrimp",
+  "interface": {
+    "displayName": "Crawshrimp"
+  },
+  "plugins": [
+    {
+      "name": "crawshrimp-skill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/crawshrimp-skill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

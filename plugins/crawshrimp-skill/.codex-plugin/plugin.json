@@ -1,0 +1,28 @@
+{
+  "name": "crawshrimp-skill",
+  "version": "0.1.0",
+  "description": "CDP 9222 web operation protocol for API-first browser tasks with evidence.",
+  "author": {
+    "name": "Yicheng Xing"
+  },
+  "homepage": "https://crawshrimp.com/",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Crawshrimp Skill",
+    "shortDescription": "Operate live webpages through the user's CDP 9222 browser.",
+    "longDescription": "Crawshrimp Skill helps Codex observe, plan, operate, verify, journal, and distill live webpage workflows. It prioritizes page-owned APIs and request paths before manual clicking, reuses the user's existing CDP 9222 browser session, and records evidence for reusable browser automation.",
+    "developerName": "Yicheng Xing",
+    "category": "Productivity",
+    "capabilities": [
+      "Browser Automation",
+      "Data Extraction",
+      "Workflow Distillation"
+    ],
+    "websiteURL": "https://crawshrimp.com/",
+    "defaultPrompt": [
+      "Use Crawshrimp Skill to inspect the current webpage.",
+      "Extract this page's table through the CDP 9222 browser.",
+      "Turn this web workflow into reusable evidence."
+    ]
+  }
+}
